@@ -1,59 +1,43 @@
-<h1 align="center">Hi, I'm Shaik Magbul Basha 👋</h1>
+# Shaik Magbul Basha
 
-<p align="center">
-  <a href="https://magbul-portfolio.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=8B5CFF&center=true&vCenter=true&width=640&lines=Software+Engineer+%C2%B7+AI+Evaluation+%C2%B7+Full-Stack;AI+Software+Engineering+Fellow+%40+Handshake+AI;I+build+products+people+pay+through;and+tasks+that+frontier+AI+agents+fail." alt="Typing intro" />
-  </a>
-</p>
+**AI Evaluation Engineer · LLM and coding-agent benchmarking · Applied data science**
 
-<p align="center">
-  <a href="https://magbul-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-magbul--portfolio.vercel.app-8B5CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/magbul-basha123"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:magbulbasha990894@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-SDE%20roles-2EA44F?style=for-the-badge" alt="Open to SDE roles" />
-</p>
+I build benchmark tasks that show where frontier AI models and coding agents fail: reproducible environments, hidden tests, and questions with one checkable answer.
 
----
+[Portfolio](https://magbul-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/magbul-basha123/) · [Email](mailto:magbulbasha990894@gmail.com)
 
-### 🧑‍💻 About me
+## Experience
 
-- 🤖 **AI Software Engineering Fellow @ Handshake AI** (Project Dynamo, Jul 2026 – present): I write the benchmark tasks AI coding agents are graded on, each packed into a reproducible **Docker** image with a hidden **pytest** verifier, oracle / no-op runs and **pass@k** difficulty trials.
-- 🧠 **Project Mark Fellow @ Handshake AI**: analytical decision tasks on real public datasets with one exact answer that frontier models get wrong.
-- 🚀 Shipped **My Maidanam**, a live turf-booking app taking real **UPI payments** through Razorpay.
-- 🎓 **B.Tech CSE, SASTRA University** (2022 – 2026) · CGPA **8.04**
-- 📍 Nandyal, India · open to relocate anywhere in India or remote
+**Handshake AI** (contract, remote)
 
----
-
-### 🚀 Featured work
-
-| Project | What it does | Stack |
+| Role | Dates | Work |
 |---|---|---|
-| **[My Maidanam](https://my-maidhanam.vercel.app)** · live | Sports-turf booking: search by sport, area and price, book a slot, pay by UPI, get a digital ticket. Slot holds, auto-refunds on failed bookings, owner portal, installable PWA. | Next.js · React · Razorpay · PWA · Vercel |
-| **[PlacementCamp](https://github.com/MagbulBasha2/PLACEMENTCAMP)** | Placement-prep platform: DSA roadmaps, timed aptitude tests, admin CMS. 23-table Postgres schema, row-level security on every table, server-side grading, rate limiting. | TypeScript · React 19 · TanStack Start · Supabase · Zod |
-| **[Text Summarizer](https://github.com/MagbulBasha2/Textsummarization)** | Hybrid extractive summarizer scoring content and topic saliency; benchmarked against TextRank, LexRank, LSA, Luhn, KL-Sum and SumBasic. | PyTorch · BiLSTM · FastText · LDA · spaCy |
-| **[Alzheimer's Detection](https://github.com/MagbulBasha2/Alzheimer-s-Disease-Detection-Using-Deep-Learning)** | Deep-learning project for Alzheimer's disease detection. | Python · Deep Learning |
-| **[3D Portfolio](https://magbul-portfolio.vercel.app)** · live | Interactive WebGL portfolio with a shader orb, scroll animations and physics-based tech balls. | Three.js · GSAP · Lenis |
+| AI Evaluation Fellow, Analytical Benchmarks | Aug 2026 – Present | Decision tasks on real, multi-source data, each with one deterministic recommendation and a reproducible reference solution |
+| AI Evaluation Engineer, LLM Reasoning | Nov 2026 – Dec 2026 | Multi-step analytical tasks on public health and financial data, using survival analysis, competing risks and difference-in-differences |
+| AI Software Engineering Fellow, Agent Benchmarking | Jul 2026 – Sep 2026 | About 40 terminal tasks for coding agents, each with a Docker environment, a reference solution and a hidden pytest verifier |
 
----
+The benchmark tasks themselves are not published here.
 
-### 🛠️ Tech stack
+## Selected projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,py,ts,js,cpp,html,css&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,spring,flask,threejs&theme=dark" alt="Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,pytorch&theme=dark" alt="Data and AI" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github,githubactions,vercel&theme=dark" alt="Tools" />
-</p>
+| Project | What it is | Stack |
+|---|---|---|
+| [Demand forecasting](https://github.com/MagbulBasha2/retail-demand-forecasting) | Daily sales forecasts for 10 stores × 50 items, with a time-based split and a Flask app | Python, pandas, XGBoost |
+| [Consumer complaint classification](https://github.com/MagbulBasha2/consumer-complaint-classification) | Four-class text classification on 1.3 million complaints, with per-class error analysis | scikit-learn, TF-IDF |
+| [Extractive text summarization](https://github.com/MagbulBasha2/extractive-text-summarization) | Hybrid summarizer that scores sentences by content, topic, novelty and position (team of 3) | PyTorch, Gensim, spaCy |
+| [Alzheimer's stage classification](https://github.com/MagbulBasha2/alzheimers-mri-classification) | Transfer learning on brain MRI images (final-year project, team of 3) | PyTorch, torchvision |
+| [PlacementCamp](https://github.com/MagbulBasha2/placementcamp) | Placement-prep platform: 23-table schema, row-level security, server-side quiz grading | TypeScript, React, PostgreSQL |
+| [My Maidanam](https://my-maidhanam.vercel.app) | Sports-turf booking app with slot holds, refunds for failed bookings and an owner portal (payments in test mode) | Next.js, PostgreSQL, Razorpay |
 
-**Also:** pytest · JUnit · REST APIs · Razorpay · LLM & agent evaluation · NLP · DSA · OOP · DBMS
+## Skills
 
----
+- **AI evaluation:** benchmark task design, reference solutions, pytest verifiers, failure analysis
+- **Data and statistics:** pandas, NumPy, SQL, record linkage, survival analysis, difference-in-differences, bootstrap
+- **Machine learning:** PyTorch, scikit-learn, XGBoost, spaCy, Gensim
+- **Engineering:** Python, TypeScript, Java, C++, Docker, Linux, Git, GitHub Actions, PostgreSQL, Flask, Next.js
 
-### 🌱 Right now
+## Education
 
-- 🧪 Building Dockerized benchmark tasks and pytest verifiers for AI coding agents
-- 🏗️ Building **PlacementHub**, a placement-prep platform for Indian engineering students
-- 📚 Going deeper into System Design and Spring Boot
+B.Tech in Computer Science and Engineering, SASTRA Deemed to be University, 2022 – 2026 (CGPA 8.04/10)
 
-<p align="center"><i>Open to full-time SDE and AI engineering roles. Let's build something real.</i></p>
+Open to remote roles in AI evaluation, LLM benchmarking and applied data science.
